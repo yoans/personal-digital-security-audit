@@ -183,6 +183,7 @@ If you maintain a professional presence and personal social presence, consider u
 | WhatsMyName | Web-based username search | [whatsmyname.app](https://whatsmyname.app) |
 | TinEye | Reverse image search | [tineye.com](https://tineye.com) |
 | SimpleLogin | Email aliasing | [simplelogin.io](https://simplelogin.io) |
+| f*ck data brokers | Free, open-source local generator and tracker for deletion and opt-out requests | [databrokers.dev](https://databrokers.dev/) |
 | Incogni | Automated data broker removal | [incogni.com](https://incogni.com) |
 | DeleteMe | Automated data broker removal + reports | [joindeleteme.com](https://joindeleteme.com) |
 | Google Voice | Free second phone number | [voice.google.com](https://voice.google.com) |
